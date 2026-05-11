@@ -1,0 +1,13 @@
+flask
+gunicorn
+opencv-python
+ultralytics
+numpy
+pandas
+matplotlib
+faiss-cpu
+sentence-transformers
+deep-sort-realtime
+scikit-learn
+mediapipe
+reportlab

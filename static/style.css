@@ -1,0 +1,22 @@
+body{
+    background:#081b29;
+    color:white;
+    font-family:Arial;
+    text-align:center;
+}
+
+.container{
+    margin-top:50px;
+}
+
+.card{
+    width:60%;
+    margin:auto;
+    background:#112e42;
+    padding:20px;
+    border-radius:15px;
+}
+
+h1{
+    color:cyan;
+}
