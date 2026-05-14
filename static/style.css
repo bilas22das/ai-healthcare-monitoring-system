@@ -79,3 +79,94 @@ body{
 .dashboard-card h3{
     color:cyan;
 }
+.upload-section{
+    text-align:center;
+    margin:50px;
+}
+
+.upload-section input{
+    padding:10px;
+    margin:20px;
+}
+
+.upload-section button{
+    padding:12px 25px;
+    background:cyan;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+}
+.live-section{
+    text-align:center;
+    margin-top:50px;
+}
+
+.live-section img{
+    border:4px solid cyan;
+    border-radius:15px;
+}
+.chart-section{
+    text-align:center;
+    margin-top:40px;
+}
+
+.chart-section img{
+    width:70%;
+    border-radius:15px;
+    border:4px solid cyan;
+}
+
+.logs-section{
+    width:80%;
+    margin:auto;
+    margin-top:50px;
+}
+
+.log-card{
+    background:#112e42;
+    padding:15px;
+    margin:10px;
+    border-radius:10px;
+    color:white;
+}
+.analytics-btn{
+    text-align:center;
+    margin-top:40px;
+}
+
+.analytics-btn button{
+    padding:15px 30px;
+    font-size:18px;
+    background:cyan;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+.chat-box{
+    text-align:center;
+    margin-top:60px;
+}
+
+.chat-box input{
+    width:60%;
+    padding:15px;
+    font-size:18px;
+}
+
+.chat-box button{
+    padding:15px 25px;
+    background:cyan;
+    border:none;
+    border-radius:10px;
+}
+
+.answer-box{
+    width:70%;
+    margin:auto;
+    margin-top:40px;
+    background:#112e42;
+    padding:30px;
+    border-radius:15px;
+    color:white;
+}

@@ -11,3 +11,6 @@ deep-sort-realtime
 scikit-learn
 mediapipe
 reportlab
+torch
+torchvision
+Pillow

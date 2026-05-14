@@ -1,0 +1,11 @@
+Activity: Sleeping / Lying | Risk: Medium
+Activity: Sleeping / Lying | Risk: Medium
+Activity: Sleeping / Lying | Risk: Medium
+Activity: Possible Fall Detected | Risk: High
+Activity: Possible Fall Detected | Risk: High
+Activity: Sitting | Risk: Low
+Activity: Sleeping / Lying | Risk: Medium
+Activity: Sleeping / Resting | Risk: Low | Emotion: Neutral
+Activity: Sleeping / Resting | Risk: Low | Emotion: Neutral
+Activity: Sleeping / Resting | Risk: Low | Emotion: Neutral
+Activity: Possible Fall Detected | Risk: High | Emotion: Neutral

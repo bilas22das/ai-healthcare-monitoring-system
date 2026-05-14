@@ -57,6 +57,52 @@
         </div>
 
     </div>
+    <div class="upload-section">
+
+    <h2>Upload Patient Video</h2>
+
+    <form action="/upload" method="POST" enctype="multipart/form-data">
+
+        <input type="file" name="video">
+
+        <button type="submit">
+            Upload & Analyze
+        </button>
+
+    </form>
+
+</div>
+<div class="analytics-btn">
+
+    <a href="/analytics">
+
+        <button>
+            Open AI Analytics Dashboard
+        </button>
+
+    </a>
+
+</div>
+<div class="analytics-btn">
+
+    <a href="/chat">
+
+        <button>
+            Open AI Healthcare Assistant
+        </button>
+
+    </a>
+
+</div>
+<div class="live-section">
+
+    <h2>Live AI Monitoring</h2>
+
+    <img src="{{ url_for('video_feed') }}"
+    width="700">
+
+</div>
+
 
     <div class="footer">
 

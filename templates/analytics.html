@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>AI Analytics</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <h1>AI Healthcare Analytics Dashboard</h1>
+
+    </div>
+
+    <div class="chart-section">
+
+        <h2>Activity Analytics</h2>
+
+        <img src="{{ url_for('static',
+        filename='chart.png') }}">
+
+    </div>
+
+    <div class="logs-section">
+
+        <h2>Activity Logs</h2>
+
+        {% for log in logs %}
+
+            <div class="log-card">
+
+                Time: {{ log.time }} sec |
+                Activity: {{ log.activity }} |
+                Risk: {{ log.risk }} |
+                Emotion: {{ log.emotion }}
+
+            </div>
+
+        {% endfor %}
+
+    </div>
+
+</body>
+
+</html>

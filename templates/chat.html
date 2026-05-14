@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>AI Healthcare Chatbot</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <h1>AI Healthcare Assistant</h1>
+
+    </div>
+
+    <div class="chat-box">
+
+        <form method="POST">
+
+            <input type="text"
+            name="question"
+            placeholder="Ask healthcare question">
+
+            <button type="submit">
+                Ask AI
+            </button>
+
+        </form>
+
+        <div class="answer-box">
+
+            {{ answer }}
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
